@@ -63,30 +63,6 @@ The figures appear below the plot, and each run adds one row per joint to the **
 
 If you change the gains during a run, the run is marked "(gains changed)". Its metrics are recorded against the gains it started with.
 
-## PID tab: disturbance testing
-
-The **Disturbance** box adds random noise to the joints during a PID move. It works on the real arm and in simulation.
-
-- **How it's applied:** the noise is added to the step command sent to the motors, so each joint is pushed off where the PID is holding it. The PID never sees the noise directly; it only sees the result through the encoders, like a real load disturbance.
-- **Kind of noise:** band-limited random noise, specifically an Ornstein–Uhlenbeck process: d ← a·d + σ·√(1−a²)·N(0,1), with a = exp(−2π·bandwidth·dt).
-- **Amount (° RMS):** a slider from 0 to 10°, where 0 means off. You can change it during a run.
-- **Bandwidth (Hz):** how quickly the noise wanders. 0.5 Hz is slow pushing; 2–5 Hz is fast jitter. On the real arm, the stepper's speed and acceleration limits also smooth the noise.
-- **J1 / J2:** choose which joints get noise.
-
-**How a noise run goes:** the joints can't settle while the noise is on, so a run lasts the full **Timeout**. The noise then switches off, the arm settles, and the run ends with the outcome *disturbance test complete*.
-
-**What's reported for each joint**, over the period when the noise was on and the joint had already reached its target:
-
-| Metric | Meaning |
-|---|---|
-| Disturbance RMS / peak | size of the noise actually applied |
-| Error RMS / max \|error\| | how far the joint was pushed off target |
-| Rejection ratio | error RMS ÷ disturbance RMS. About 1 means no rejection; smaller is better |
-
-These figures appear in the tab, in the run history (*Dist °* and *RMS e °* columns), in `report.png` (where the noise is drawn on the error plots), and in `summary.csv`. Folder names end in `_dist<amount>`. A joint with its noise turned off still reports its error RMS, which shows how much the other joint's motion disturbs it.
-
-In a noise run, the overshoot, peak and settling figures include the effect of the noise. To compare clean step responses, do a run with the noise at 0. To compare disturbance rejection between gain sets, use the same amount and bandwidth each time.
-
 ## Serial protocol (115200 baud, one command per line)
 
 | Command | Meaning | Reply |
