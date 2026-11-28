@@ -1,0 +1,31 @@
+{
+  "x": 192.5,
+  "y": 146.5,
+  "elbow": "negative",
+  "mode": "sim",
+  "gravity": true,
+  "tol": 0.3,
+  "settle": 0.5,
+  "timeout": 15.0,
+  "plot": "error",
+  "save_hw": true,
+  "save_sim": false,
+  "dist_amp": 0.0,
+  "dist_bw": 5.0,
+  "dist_joints": [
+    true,
+    true
+  ],
+  "gains": [
+    {
+      "kp": 5.0,
+      "ki": 0.0,
+      "kd": 0.0
+    },
+    {
+      "kp": 5.0,
+      "ki": 0.0,
+      "kd": 0.0
+    }
+  ]
+}

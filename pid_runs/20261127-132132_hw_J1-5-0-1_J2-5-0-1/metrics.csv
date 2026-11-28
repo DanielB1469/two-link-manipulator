@@ -1,0 +1,20 @@
+metric,unit,joint_1,joint_2
+Kp,,5.0,5.0
+Ki,,0.0,0.0
+Kd,,1.0,1.0
+Start angle,°,+45.00,-45.00
+Target angle,°,+62.18,-25.70
+Step size,°,+17.18,+19.30
+Rise time (10–90 %),s,1.146,0.962
+Delay time (to 50 %),s,0.832,0.752
+Peak time,s,—,—
+Percent overshoot,%,0.0,0.0
+Overshoot,°,0.00,0.00
+Settling band (±),°,0.34,0.39
+Settling time,s,2.320,2.269
+Final error,°,+0.228,+0.248
+Steady-state error,°,+0.228,+0.248
+Max |error| after reaching target,°,0.00,0.00
+IAE  ∫|e|dt,°·s,15.196,16.003
+ISE  ∫e²dt,°²·s,186.185,222.572
+ITAE  ∫t|e|dt,°·s²,8.677,8.614

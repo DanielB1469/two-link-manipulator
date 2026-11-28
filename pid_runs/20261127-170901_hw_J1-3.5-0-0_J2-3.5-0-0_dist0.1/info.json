@@ -1,0 +1,122 @@
+{
+  "run": "20261127-170901",
+  "timestamp": "2026-11-27 17:09:01",
+  "mode": "hw",
+  "outcome": "disturbance test complete",
+  "gains": [
+    {
+      "kp": 3.5,
+      "ki": 0.0,
+      "kd": 0.0
+    },
+    {
+      "kp": 3.5,
+      "ki": 0.0,
+      "kd": 0.0
+    }
+  ],
+  "target_xy": [
+    100.5,
+    227.0
+  ],
+  "target_deg": [
+    45.55354511768827,
+    46.61292332329276
+  ],
+  "tol_deg": 0.3,
+  "settle_window_s": 0.5,
+  "timeout_s": 15.0,
+  "duration_s": 15.611558675765991,
+  "tip_error_mm": 0.27316508943436346,
+  "joints": [
+    {
+      "ratio": "40: 1",
+      "microsteps": 8,
+      "max_speed_dps": 300.0,
+      "accel_dps2": 600.0,
+      "link_mm": 150.0,
+      "encoder_ppr": 600
+    },
+    {
+      "ratio": "80 : 16",
+      "microsteps": 8,
+      "max_speed_dps": 500.0,
+      "accel_dps2": 1000.0,
+      "link_mm": 120.0,
+      "encoder_ppr": 600
+    }
+  ],
+  "notes": "overshoot/peak/settling include the disturbance \u2014 compare clean step response with noise off, rejection with the disturbance rows",
+  "disturbance": {
+    "amplitude_deg_rms_at_start": 0.1,
+    "max_amplitude_deg_rms": 0.1,
+    "bandwidth_hz": 5.0,
+    "joints": [
+      true,
+      true
+    ],
+    "applied_to": "step command (position disturbance at the motor)"
+  },
+  "metrics": [
+    {
+      "start_deg": 0.0,
+      "target_deg": 45.55354511768827,
+      "step_deg": 45.55354511768827,
+      "rise_time_s": 1.8778991435369765,
+      "delay_time_s": 1.5393487130940473,
+      "peak_time_s": 2.734680652618408,
+      "peak_deg": 45.75,
+      "overshoot_pct": 0.4312614568288353,
+      "overshoot_deg": 0.19645488231172323,
+      "settling_band_deg": 0.9110709023537655,
+      "settling_time_s": 2.5983316898345947,
+      "final_error_deg": -0.04645488231172834,
+      "ss_error_deg": -0.04645488231172834,
+      "max_error_after_target_deg": 0.2535451176882759,
+      "iae": 69.57292375982188,
+      "ise": 2319.3238433043266,
+      "itae": 71.71377499977643
+    },
+    {
+      "start_deg": 0.3,
+      "target_deg": 46.61292332329276,
+      "step_deg": 46.312923323292765,
+      "rise_time_s": 0.6820176916212592,
+      "delay_time_s": 0.7827271848690392,
+      "peak_time_s": 5.4859299659729,
+      "peak_deg": 46.8,
+      "overshoot_pct": 0.40394054895072085,
+      "overshoot_deg": 0.1870766767072352,
+      "settling_band_deg": 0.9262584664658553,
+      "settling_time_s": 1.2780826091766357,
+      "final_error_deg": -0.0370766767072368,
+      "ss_error_deg": -0.0370766767072368,
+      "max_error_after_target_deg": 0.26292332329276036,
+      "iae": 36.86817618210742,
+      "ise": 1321.4380977951491,
+      "itae": 26.15955591007316
+    }
+  ],
+  "disturbance_metrics": [
+    {
+      "t_start_s": 2.5983316898345947,
+      "t_end_s": 15.046062707901001,
+      "window_s": 12.447731018066406,
+      "dist_rms_deg": 0.10017895516802876,
+      "dist_peak_deg": 0.3055870597161743,
+      "err_rms_deg": 0.1163711754321344,
+      "err_max_deg": 0.5535451176882731,
+      "rejection_ratio": 1.1616329521200004
+    },
+    {
+      "t_start_s": 1.2780826091766357,
+      "t_end_s": 15.046062707901001,
+      "window_s": 13.767980098724365,
+      "dist_rms_deg": 0.10011005464035769,
+      "dist_peak_deg": 0.2588487581136434,
+      "err_rms_deg": 0.14587634431829088,
+      "err_max_deg": 0.7129233232927632,
+      "rejection_ratio": 1.4571597712372368
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "port": "/dev/cu.usbmodem1201",
+  "closed_loop": true,
+  "joints": [
+    {
+      "ratio": "40: 1",
+      "steps_per_rev": 200,
+      "microsteps": 8,
+      "min_deg": -35.0,
+      "max_deg": 90.0,
+      "max_speed": 60.0,
+      "accel": 120.0,
+      "invert": true,
+      "link_mm": 150.0,
+      "encoder_ppr": 600,
+      "encoder_invert": true,
+      "tol_deg": 0.5
+    },
+    {
+      "ratio": "80 : 16",
+      "steps_per_rev": 200,
+      "microsteps": 8,
+      "min_deg": -135.0,
+      "max_deg": 135.0,
+      "max_speed": 500.0,
+      "accel": 2000.0,
+      "invert": true,
+      "link_mm": 120.0,
+      "encoder_ppr": 600,
+      "encoder_invert": true,
+      "tol_deg": 0.5
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "run": "20261127-122621",
+  "timestamp": "2026-11-27 12:26:21",
+  "mode": "hw",
+  "outcome": "reached target",
+  "gains": [
+    {
+      "kp": 6.0,
+      "ki": 0.0,
+      "kd": 0.0
+    },
+    {
+      "kp": 6.0,
+      "ki": 0.0,
+      "kd": 0.0
+    }
+  ],
+  "target_xy": [
+    175.0,
+    186.5
+  ],
+  "target_deg": [
+    63.47321084624343,
+    -37.63957152861191
+  ],
+  "tol_deg": 0.3,
+  "settle_window_s": 0.5,
+  "timeout_s": 15.0,
+  "duration_s": 4.6966540813446045,
+  "tip_error_mm": 0.5111158478046113,
+  "joints": [
+    {
+      "ratio": "40: 1",
+      "microsteps": 8,
+      "max_speed_dps": 60.0,
+      "accel_dps2": 120.0,
+      "link_mm": 150.0,
+      "encoder_ppr": 600
+    },
+    {
+      "ratio": "80 : 16",
+      "microsteps": 8,
+      "max_speed_dps": 240.0,
+      "accel_dps2": 500.0,
+      "link_mm": 120.0,
+      "encoder_ppr": 600
+    }
+  ],
+  "notes": "",
+  "metrics": [
+    {
+      "start_deg": 0.0,
+      "target_deg": 63.47321084624343,
+      "step_deg": 63.47321084624343,
+      "rise_time_s": 2.883169651487283,
+      "delay_time_s": 2.180898107041231,
+      "peak_time_s": 4.007733106613159,
+      "peak_deg": 64.8,
+      "overshoot_pct": 2.090313592250048,
+      "overshoot_deg": 1.3267891537565584,
+      "settling_band_deg": 1.2694642169248687,
+      "settling_time_s": 4.070495128631592,
+      "final_error_deg": 0.1732108462434354,
+      "ss_error_deg": 0.15821084624343557,
+      "max_error_after_target_deg": 1.3267891537565646,
+      "iae": 135.902032549135,
+      "ise": 6209.642698527281,
+      "itae": 179.9339739635192
+    },
+    {
+      "start_deg": 0.0,
+      "target_deg": -37.63957152861191,
+      "step_deg": -37.63957152861191,
+      "rise_time_s": 0.7060125199740559,
+      "delay_time_s": 0.7671059909743542,
+      "peak_time_s": 1.229914903640747,
+      "peak_deg": -40.5,
+      "overshoot_pct": 7.5995245302240555,
+      "overshoot_deg": 2.8604284713880914,
+      "settling_band_deg": 0.7527914305722382,
+      "settling_time_s": 1.4389209747314453,
+      "final_error_deg": -0.1395715286119099,
+      "ss_error_deg": -0.1395715286119099,
+      "max_error_after_target_deg": 2.86042847138809,
+      "iae": 28.41828861183454,
+      "ise": 822.1336036569578,
+      "itae": 13.353466373263643
+    }
+  ]
+}
